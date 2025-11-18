@@ -7,7 +7,7 @@
   </p>
 
   <p align="left">
-    🧐 I’m interested in <strong>Programming, IoT, Computer Vision, Machine Learning, AI, and cybersecurity </strong>...
+    🧐 I’m interested in <strong>Programming, Robotics, Computer Vision, Machine Learning, AI, and Cybersecurity </strong>
   </p>
 
   <p align="left">
