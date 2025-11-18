@@ -3,11 +3,11 @@
   <p align="left"> 
     <a href="https://github.com/Strateago/?tab=follow">
     <img src="https://img.shields.io/github/followers/Strateago?label=Follow&style=social" align="right"/></a>
-    👋 Hi, I’m <strong>@Strateago</strong>, also known as <strong>Thiago</strong>. I'm a Computer Engineering Student at <a href="https://www.cin.ufpe.br" target="_blank" rel="noopener noreferrer">CIn UFPE</a>!
+    👋 Hello, I’m <strong>@Strateago</strong>, also known as <strong>Thiago</strong>. I'm a Computer Engineering Student at <a href="https://www.cin.ufpe.br" target="_blank" rel="noopener noreferrer">CIn UFPE</a>!
   </p>
 
   <p align="left">
-    🧐 I’m interested in <strong>Programming, Robotics, Computer Vision, Machine Learning, AI, and Cybersecurity </strong>
+    🧐 I’m interested in <strong>Programming, Robotics, AI, and Cybersecurity </strong>
   </p>
 
   <p align="left">
@@ -23,7 +23,7 @@
     <a href="https://instagram.com/Strateago" alt="Instagram">
     <img src="https://img.icons8.com/fluent/48/000000/instagram-new.png"/></a>
 
-    <a href="https://www.linkedin.com/in/thiagograngeiro/" alt="Linkedin">
+    <a href="https://www.linkedin.com/in/thiagojgcosta/" alt="Linkedin">
     <img src="https://img.icons8.com/fluent/48/000000/linkedin.png"/></a>
   </p> 
 </div>
