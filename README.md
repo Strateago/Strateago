@@ -13,6 +13,7 @@ I work on state estimation, 3D perception and robot software in C++, Python and 
 - **[Inertial robotics simulations](https://github.com/Strateago/inertial-robotics-simulations)**: Python simulations on SO(3) and other manifolds: hexarotor and helicopter control, Dzhanibekov effect, Lie bracket motion (ENSTA course exercises).
 - **[SUTURA – autonomous suturing robot](https://github.com/henrique-kado/SUTURA)**: ROS 2 system around a Niryo Ned1 arm; I work on 3D perception and surface reconstruction from Kinect v2 / iSense point clouds. *(ENSTA team project, in progress)*
 - **[4-DOF robotic arm](https://github.com/Strateago/robotic-arm-kinematics)**: closed-form forward/inverse kinematics with homogeneous transforms and trapezoidal joint-space trajectory planning; FK/IK round trip validated to 1e-14 cm. *(CIn-UFPE Robotics course, team project)*
+- **[x86 bootloader & game kernel](https://github.com/Strateago/IF677_InfraSoftware)**: two-stage bootloader and 16-bit real-mode kernel in x86 Assembly that boots into two games (Fuja do Luy, Pong); BIOS interrupts for disk, video and keyboard. *(CIn-UFPE Software Infrastructure, team of 3)*
 - **[NU-ADM mesh data structure](https://github.com/Strateago/Projeto-IC)**: undergraduate research at i-LITPEG/UFPE; Python/NumPy indexing for multiscale reservoir simulation on meshes up to 28M cells, ~1000× speedup.
 
 ## Stack
