@@ -1,45 +1,18 @@
-<!---<img src="https://yt3.ggpht.com/ytc/AAUvwngabyfwk4Q3Le9P1uNdWy5rTTBmEzJz9oV_E_w6XN0=s150-c-k-c0x00ffffff-no-rj" min-width="200px" max-width="200px" width="200px" align="right" alt="ER">---!>
-<div>
-  <p align="left"> 
-    <a href="https://github.com/Strateago/?tab=follow">
-    <img src="https://img.shields.io/github/followers/Strateago?label=Follow&style=social" align="right"/></a>
-    👋 Hello, I’m <strong>@Strateago</strong>, also known as <strong>Thiago</strong>. I'm a Computer Engineering Student at <a href="https://www.cin.ufpe.br" target="_blank" rel="noopener noreferrer">CIn UFPE</a>!
-  </p>
+# Thiago Costa
 
-  <p align="left">
-    🧐 I’m interested in <strong>Programming, Robotics, AI, and Cybersecurity </strong>
-  </p>
+Robotics engineering student, double degree: **ENSTA (Brest, France)** × **CIn-UFPE (Brazil)**.
+I work on state estimation, 3D perception and robot software in C++, Python and ROS 2.
 
-  <p align="left">
-    📫 How to reach me:
-  </p>
+📌 Looking for a 3–4 month internship from **May 2027** (robotics, perception, estimation), France or Europe.
 
-  <ul>
-    <li> <b> E-mail: </b>
-    <a href="mailto:tjgc@cin.ufpe.br" alt="email"> tjgc@cin.ufpe.br </a>
-  </ul>
+## Projects
 
-  <p align="left">
-    <a href="https://instagram.com/Strateago" alt="Instagram">
-    <img src="https://img.icons8.com/fluent/48/000000/instagram-new.png"/></a>
+- **[DDBoat – autonomous surface vessel](https://github.com/henrique-kado/DDBOAT)**: Kalman-filtered GPS navigation, potential-field guidance, two-boat cooperation; six missions field-tested at Lake Guerlédan, return to within 0.98 m of target. *(team of 3, equal contribution)*
+- **[SUTURA – autonomous suturing robot](https://github.com/henrique-kado/SUTURA)**: ROS 2 system around a Niryo Ned1 arm; I work on 3D perception and surface reconstruction from Kinect v2 / iSense point clouds. *(ENSTA team project, in progress)*
+- **[NU-ADM mesh data structure](https://github.com/Strateago/Projeto-IC)**: undergraduate research at i-LITPEG/UFPE; Python/NumPy indexing for multiscale reservoir simulation on meshes up to 28M cells, ~1000× speedup.
 
-    <a href="https://www.linkedin.com/in/thiagojgcosta/" alt="Linkedin">
-    <img src="https://img.icons8.com/fluent/48/000000/linkedin.png"/></a>
-  </p> 
-</div>
+## Stack
 
-<div>
-  <a href="https://github.com/Strateago" alt="Strateago">
+C++ · Python (NumPy, OpenCV) · C · ROS 2 · CMake · Linux · Git · SQL
 
- <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Strateago&show_icons=true&theme=dracula&include_all_commits=true&border_radius=15&count_private=true&hide_border=true&title_color=87CEFA&icon_color=FFD700&layout=compact" width="360px" alt="ER"
-<div align="left">
-   
- <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Strateago&layout=compact&langs_count=8&theme=dracula&hide_border=true&border_radius=10&title_color=87CEFA&icon_color=FFD700&hide=Jupyter%20Notebook,Verilog,Stata,Makefile,Mathematica,Batchfile,Standard%20ML,Scheme" width="356px"
-
-  </a>
-</div>
-  
-<!---
-Strateago/Strateago is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+📫 thiagojgcosta@gmail.com · [LinkedIn](https://www.linkedin.com/in/thiagojgcosta/)
